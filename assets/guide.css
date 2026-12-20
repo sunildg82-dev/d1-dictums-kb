@@ -1,0 +1,74 @@
+@font-face{font-family:Guide Devanagari;src:url('devanagari.ttf') format('truetype');font-weight:100 900;font-display:swap}
+:root{color:#1e293b;background:#f1f5f9;font-family:system-ui,"Guide Devanagari",sans-serif;line-height:1.62}
+*{box-sizing:border-box}
+body{margin:0}
+[lang=hi]{font-family:"Guide Devanagari",system-ui,sans-serif;line-height:1.68}
+[hidden]{display:none!important}
+:root[data-mode=en] .lang-hi,:root[data-mode=hi] .lang-en{display:none}
+h1,h2,h3{line-height:1.22;font-weight:750;margin:0 0 .48em;text-wrap:balance}
+h1{font-family:Georgia,"Guide Devanagari",serif;font-size:clamp(2rem,4vw,3.4rem);letter-spacing:-.025em}
+:lang(hi) h1{font-family:"Guide Devanagari",system-ui,sans-serif;letter-spacing:0}
+p{margin:.4em 0 .8em;text-align:justify;hyphens:auto}
+.wrapper{width:min(1160px,calc(100% - 2rem));margin-inline:auto}
+.masthead{background:#fff;border-bottom:1px solid #cbd5e1;padding:1.4rem 0 2rem}
+.language,.downloads,.tools{display:flex;flex-wrap:wrap;gap:.65rem}
+.language{margin-bottom:1.65rem}
+button,input,select,.downloads a{border:1px solid #94a3b8;border-radius:.45rem;background:white;font:inherit;color:#1e293b;padding:.55rem .8rem}
+button,.downloads a,select{cursor:pointer}
+button[aria-pressed=true],.downloads a{background:#243b53;color:white;border-color:#243b53}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #16708e;outline-offset:2px}
+.downloads a{text-decoration:none;font-weight:650}
+.intro{margin-bottom:1rem}
+.intro p{max-width:75ch}
+.bilingual{display:grid;gap:1.4rem;min-width:0}
+[data-mode=both] .bilingual{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tools{align-items:end;margin-block:1.4rem .5rem}
+.tools label{display:grid;gap:.2rem;font-weight:650}
+.tools input{min-width:min(21rem,72vw)}
+#count{color:#475569;font-variant-numeric:tabular-nums}
+.dictum{background:white;border:1px solid #cbd5e1;border-radius:.72rem;padding:clamp(1rem,2.4vw,1.8rem);margin-block:1rem;display:grid;grid-template-columns:minmax(0,3fr) minmax(200px,1.3fr);gap:1.65rem}
+[data-mode=both] .dictum{grid-template-columns:minmax(0,1fr)}
+[data-mode=both] .dictum aside{max-width:340px;margin-inline:auto}
+.eyebrow,.timestamp,.time{font-size:.85em;color:#475569;font-weight:650}
+.eyebrow,.timestamp,.time,figcaption{text-align:start}
+.timestamp{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4em;font-variant-numeric:tabular-nums}
+.text-block{margin-block:.85em}
+.text-block h3{font-size:1em}
+.proof{padding-inline-start:1.35em;margin:.35em 0;text-align:justify}
+.proof li{padding-inline-start:.15em;margin-bottom:.25em}
+figure{margin:0;border:1px solid #cbd5e1;border-radius:.45rem;padding:.55rem;background:white}
+figure img,figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:.82em;color:#475569;margin-top:.45em}
+figcaption span{display:block}
+dl{margin:.3em 0;font-size:.86em}
+dl div{display:grid;grid-template-columns:minmax(5.5em,1fr) 2fr;gap:.6em;border-bottom:1px solid #e2e8f0;padding:.24em 0}
+dt{font-weight:650}
+dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:680px){
+ .dictum,[data-mode=both] .bilingual{grid-template-columns:minmax(0,1fr)}
+ .dictum aside{max-width:345px}
+}
+@page{size:A4;margin:0}
+.print{background:white;font-size:10.1pt;line-height:1.4}
+.print:lang(hi){line-height:1.48}
+.paper{width:210mm;height:297mm;padding:11mm 17mm 10mm;display:grid;grid-template-rows:8mm minmax(0,1fr) 7mm;gap:4mm;break-after:page}
+.paper:last-child{break-after:auto}
+.running,.folio{font-size:8pt;color:#475569;border-bottom:1px solid #cbd5e1;padding-bottom:1.8mm;align-self:start}
+.folio{border-bottom:0;border-top:1px solid #cbd5e1;padding:2mm 0 0;display:flex;justify-content:space-between;gap:2em}
+.paper-inner h1{font-size:23pt;margin-bottom:2.4mm}
+.paper-inner h3{font-size:10.8pt}
+.paper-inner .text-block{margin-block:2.5mm}
+.paper-inner .text-block p{margin:.5mm 0 1mm}
+.chart-layout{display:grid;grid-template-columns:minmax(0,1fr) 79mm;gap:6mm;align-items:start;margin-block:2.8mm}
+.chart-layout figure{padding:1.3mm;border-radius:2mm}
+.chart-layout dl{font-size:9.4pt}
+.chart-layout figcaption{margin-top:1mm;font-size:7.4pt}
+.cover{padding-top:39mm;max-width:145mm}
+.cover h1{font-size:35pt}
+.cover h2{font-size:14pt}
+.cover .edition{font-weight:700;font-size:11pt;text-align:left;color:#475569}
+.cover-rule{background:#334155;width:26mm;height:1mm;margin-block:9mm}
+.toc{padding-left:7mm;margin-top:7mm}
+.toc li{margin-bottom:2mm;border-bottom:1px solid #e2e8f0}
+.toc a{display:flex;justify-content:space-between;gap:1em;color:inherit;text-decoration:none}
