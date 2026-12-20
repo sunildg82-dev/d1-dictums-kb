@@ -1,25 +1,17 @@
 # D-1 Vedic Astrology Dictums — Reference Guide
 
-A standalone bilingual reference to traditional D-1 techniques taught by Dr. Yogesh Sharma. Each entry has a lecture timestamp, a fictional birth example, a calculated North Indian chart, a step-by-step placement check, and a distinction between lecture exceptions and editorial application notes.
+**Dictum by Dr. Yogesh Sharma (Happy Life Astro)**
+**डॉ. योगेश शर्मा (हैप्पी लाइफ एस्ट्रो) द्वारा सूत्र**
 
-## Read the guide
+A bilingual guide to the 20 sections in *D-1 DICTIM BY YOGESH SIR*. Each section retains its stated conditions, examples, analogies and exceptions. Section 13 includes the clarification that Rahu and Ketu are outside the retrograde-conjunction rule.
 
 - [Interactive guide](index.html)
 - [English PDF](pdfs/D1-Vedic-Astrology-Dictums-EN.pdf)
 - [हिन्दी पीडीएफ़](pdfs/D1-Vedic-Astrology-Dictums-HI.pdf)
 - [Bilingual data](dictums.json)
 
-Open the static guide from this folder or from a static host. Search accepts both languages. The language controls offer English, हिन्दी, and side-by-side text on a wide screen. Narrow screens stack the two texts for readability.
+Open the static guide in a browser. Search and category filters work in both languages. Side-by-side mode stacks the two texts on narrow screens.
 
-## Source and chart conventions
+The birth examples are fictional and use Lahiri sidereal signs and whole-sign houses. The angular aspect checks use full aspects of the seven classical planets. North Indian chart numerals are signs, from Aries as 1 to Pisces as 12. Asc marks the ascendant and R marks a retrograde planet. Worked charts illustrate the configuration named in the proof. The interpretations record traditional teaching.
 
-The source is the 58-minute, 32-second D-1 lecture. The reference paraphrases recoverable instructor rules and confirmed clarifications. Student questions, suggestions, personal examples, side conversations and unclear wording are excluded. The source recording and working transcripts remain private.
-
-The examples are fictional. Birth times are local and the charts use Lahiri (Chitrapaksha) ayanamsa, whole-sign houses and sidereal positions calculated by the existing local engine. North Indian charts are fixed by house. Numerals denote signs with Aries as 1 and Pisces as 12. Asc marks the ascendant, and R marks a retrograde planet. The birth example checks the placement or relationship named in its entry. Interpretations describe traditional readings.
-
-## Files
-
-- The guide is self-contained HTML with local assets.
-- The data lists both languages, source time ranges, birth data, chart paths, notes and computed placements.
-- The SVG and PDF charts are vector graphics. The Hindi edition uses an embedded Devanagari font.
-- Font terms are in [the bundled font license](assets/font-license.txt).
+The Hindi edition embeds the bundled Devanagari font. See [the font license](assets/font-license.txt).
